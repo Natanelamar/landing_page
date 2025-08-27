@@ -1,0 +1,11 @@
+
+// HEADING
+
+@mixin heading($size-key) {
+  font-family: map-get($heading-base, family);
+  font-weight: map-get($heading-base, weight);
+  line-height: map-get($heading-base, line-height);
+  font-size: map-get($heading-sizes, $size-key);
+}
+
+
